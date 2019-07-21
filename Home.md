@@ -4,9 +4,9 @@ Class Notes for 57-152 Harmony @ Carnegie Mellon University. [Home Page](https:/
 Excellent worksheets, with answer keys, can be found on [Gene Biringer's music theory website](http://www2.lawrence.edu/fast/BIRINGEG/media/theory_funds/index.html).
 
 
-## Table of Contents
+# Table of Contents
 
-### Music Theory Fundamentals
+## Music Theory Fundamentals
 Topic 1: Pitch and Pitch Notation
 - [ASA pitch designations](https://github.com/haohanz/Music-Theory/blob/master/Fundamentals/ASA%20pitch%20designations.pdf)
 - [Clefs](https://github.com/haohanz/Music-Theory/blob/master/Fundamentals/Clefs.pdf)
@@ -37,7 +37,7 @@ Topic 6: Seventh Chords
 - [Inversions of Seventh Chords](https://github.com/haohanz/Music-Theory/blob/master/Fundamentals/Inversions%20of%20Seventh%20Chords.pdf)
 
 
-### Harmony
+## Harmony
 - Basics of Partwriting and Harmonic Analysis
   - [Partwriting Basics](https://github.com/haohanz/Music-Theory/blob/master/Harmony/Partwriting%20Basics.pdf)
   - [Cadences](https://github.com/haohanz/Music-Theory/blob/master/Harmony/Cadences.pdf)
@@ -66,7 +66,7 @@ Topic 6: Seventh Chords
 - [The Phrygian II6 (Neapolitan sixth)](https://github.com/haohanz/Music-Theory/blob/master/Harmony/Phrygian%20II6%20(Neapolitan%20sixth).pdf)
 - [Augmented-Sixth Chords](https://github.com/haohanz/Music-Theory/blob/master/Harmony/Augmented-Sixth%20Chords.pdf)
 
-### Form
+## Form
 - [Basic Units: Motive, Grouping Unit, Phrase, Subphrase](https://github.com/haohanz/Music-Theory/blob/master/Form/Basic%20Units-%20Motive%2C%20Grouping%20Unit%2C%20Phrase%2C%20Subphrase.pdf)
 - [Multiple Phrases I: The Period](https://github.com/haohanz/Music-Theory/blob/master/Form/Multiple%20Phrases%20I-%20The%20Period.pdf)
 - [Symmetrical vs. Asymmetrical Periods and Hypermeter](https://github.com/haohanz/Music-Theory/blob/master/Form/Symmetrical%20vs.%20Asymmetrical%20Periods%20and%20Hypermeter.pdf)
@@ -77,7 +77,7 @@ Topic 6: Seventh Chords
 - [Graphing Phrase Structure II: Pitfalls to Avoid](https://github.com/haohanz/Music-Theory/blob/master/Form/Graphing%20Phrase%20Structure%20II-%20Pitfalls%20to%20Avoid.pdf)
 - [Examples to Lecture Notes](https://github.com/haohanz/Music-Theory/blob/master/Form/Examples%20to%20Lecture%20Notes.pdf)
 
-### Species Counterpoint
+## Species Counterpoint
 - Lecture Notes
   - [General (all species)](https://github.com/haohanz/Music-Theory/blob/master/Species%20Counterpoint/Lecture%20Notes/Species%20Counterpoint-%20General%20Notes%20(All%20Species).pdf)
   - [First species](https://github.com/haohanz/Music-Theory/blob/master/Species%20Counterpoint/Lecture%20Notes/First%20Species.pdf)
@@ -95,10 +95,10 @@ Topic 6: Seventh Chords
   - [Fourth Species](https://github.com/haohanz/Music-Theory/blob/master/Species%20Counterpoint/Tonal%20Analysis/Lecture%20Notes/Analysis%20in%20terms%20of%20counterpoint%20-%20Fourth%20species.pdf)
   - [Implied Fourth Species](https://github.com/haohanz/Music-Theory/blob/master/Species%20Counterpoint/Tonal%20Analysis/Lecture%20Notes/Analysis%20in%20terms%20of%20counterpoint%20-%20Implied%20Fourth%20species.pdf)
   
-### Transposition
+## Transposition
 - [Lecture Notes on Transposition and Reading an Orchestral Score](https://github.com/haohanz/Music-Theory/blob/master/Transposition/Transposition.pdf)
 
-### 19th Century
+## 19th Century
 - [9th's, "11th's", "13th's"](https://github.com/haohanz/Music-Theory/blob/master/19th%20Century/9th's%2C%20%2211th's%22%2C%20%2213th's%22.pdf)
 - [Altered dominants and III in major](https://github.com/haohanz/Music-Theory/blob/master/19th%20Century/Altered%20dominants%20and%20III%20in%20major.pdf)
 - [Progressions based on enharmonic diminished-seventh chords](https://github.com/haohanz/Music-Theory/blob/master/19th%20Century/Progressions%20based%20on%20enharmonic%20diminished-seventh%20chords.pdf)
@@ -107,7 +107,7 @@ Topic 6: Seventh Chords
 - [Common-tone (CT) chords](https://github.com/haohanz/Music-Theory/blob/master/19th%20Century/Common-tone%20(CT)%20chords.pdf)
 - [Equal division of the octave](https://github.com/haohanz/Music-Theory/blob/master/19th%20Century/Equal%20division%20of%20the%20octave.pdf)
 
-### 20th Centry
+## 20th Centry
 - [Pitch-Class Set Theory 1 - Set Classes](https://github.com/haohanz/Music-Theory/blob/master/20th%20Century/Pitch-Class%20Set%20Theory%201-%20Set%20Classes%20-%20Examples.pdf)
 - [Pitch-Class Set Theory 1 - Set Classes - Examples](https://github.com/haohanz/Music-Theory/blob/master/20th%20Century/Pitch-Class%20Set%20Theory%201-%20Set%20Classes%20-%20Examples.pdf)
 - [Pitch-Class Set Theory 2 - Trichords](https://github.com/haohanz/Music-Theory/blob/master/20th%20Century/Pitch-Class%20Set%20Theory%202-%20Trichords.pdf)
